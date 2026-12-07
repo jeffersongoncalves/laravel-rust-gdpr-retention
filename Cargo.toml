@@ -1,0 +1,18 @@
+[package]
+name = "laravel-rust-gdpr-retention"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "GDPR retention (Art. 5(1)(e), storage limitation) for Laravel for Rust: anonymize personal data when its retention period ends, daily, with tombstones and re-apply after a backup restore"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-gdpr-retention"
+keywords = ["laravel", "gdpr", "retention", "privacy", "anonymization"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust-privacy = { git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+laravel-rust-gdpr = { git = "https://github.com/jeffersongoncalves/laravel-rust-gdpr" }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
