@@ -2,6 +2,10 @@
 
 # Laravel Rust GDPR Retention
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-gdpr-retention?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-gdpr-retention/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-gdpr-retention/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-gdpr-retention/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-gdpr-retention?style=flat-square)](LICENSE.md)
+
 GDPR retention (Art. 5(1)(e), storage limitation) for [Laravel for Rust](https://laravel.com/rust). Personal data may be kept no longer than its purpose needs: this crate reads the retention period declared on each [laravel-rust-gdpr](https://github.com/jeffersongoncalves/laravel-rust-gdpr) field and, once it ends, anonymizes that column with the column's own strategy.
 
 - **Per column:** `name` can expire after 1 year while `email` lasts 2.
