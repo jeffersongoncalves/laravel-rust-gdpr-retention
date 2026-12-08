@@ -24,8 +24,8 @@ Rust port of [jeffersongoncalves/laravel-gdpr-retention](https://github.com/jeff
 
 ```toml
 [dependencies]
-laravel-rust-gdpr = "0.1"
-laravel-rust-gdpr-retention = "0.1"
+jeffersongoncalves-laravel-rust-gdpr = "0.1"
+jeffersongoncalves-laravel-rust-gdpr-retention = "0.1"
 ```
 
 ```rust
